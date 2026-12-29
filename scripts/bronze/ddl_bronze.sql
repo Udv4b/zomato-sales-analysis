@@ -28,8 +28,8 @@ CREATE TABLE bronze.menu (
 	menu_id NVARCHAR(50),
 	r_id INT,
 	f_id NVARCHAR(50),
-	cuisine NVARCHAR(50),
-	price INT
+	cuisine NVARCHAR(500),
+	price FLOAT
 );
 GO
 
@@ -53,12 +53,12 @@ GO
 
 CREATE TABLE bronze.restaurant (
 	id INT,
-	name NVARCHAR(50),
+	name NVARCHAR(500),
 	Country NVARCHAR(50),
 	city NVARCHAR(50),
 	rating FLOAT,
 	rating_count NVARCHAR(50),
-	cuisine NVARCHAR(50),
+	cuisine NVARCHAR(500),
 	link NVARCHAR(500),
 	address NVARCHAR(500)
 );
