@@ -59,7 +59,7 @@ CREATE TABLE silver.restaurant (
 	name NVARCHAR(500),
 	Country NVARCHAR(50),
 	city NVARCHAR(50),
-	rating NVARCHAR(50),
+	rating FLOAT,
 	rating_count NVARCHAR(50),
 	cuisine NVARCHAR(500),
 	link NVARCHAR(500),
